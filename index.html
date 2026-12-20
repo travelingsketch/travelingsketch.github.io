@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Traveling Sketch — Studio Tidying & Maintenance</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --bg-card: #F1EDE6;
+      --bg-surface: #FFFFFF;
+      --text-ink: #1E1D1B;
+      --text-muted: #66615B;
+      --accent: #C84B31;
+      --border: #E2DCD2;
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-paper);
+      color: var(--text-ink);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem 1.5rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      letter-spacing: -0.01em;
+    }
+
+    main {
+      max-width: 640px;
+      width: 100%;
+      margin: auto;
+      padding: 3rem 0;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 8px 24px rgba(30, 29, 27, 0.04);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.2rem, 5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-box {
+      background: var(--bg-card);
+      border-radius: 8px;
+      padding: 1.15rem 1.35rem;
+      font-size: 0.9rem;
+      color: var(--text-ink);
+    }
+
+    .contact-box strong {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 1.75rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">Traveling Sketch</div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        Archive Maintenance
+      </div>
+      <h1>Rearranging the shelves & scanning new pages.</h1>
+      <p>
+        The Traveling Sketch digital archive is currently offline while new zine spreads, sketchbooks, and prints are
+        cataloged. Please check back later.
+      </p>
+      <!-- <div class="contact-box">
+        <strong>Need to reach the studio in the meantime?</strong>
+        Email <a href="mailto:TBD@TBD">TBD@TBD</a> or message <a
+          href="#">@TBD</a>.
+      </div> -->
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Traveling Sketch, LLC. All rights reserved.
+  </footer>
+
+</body>
+
+</html>
